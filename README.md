@@ -12,7 +12,7 @@ This repo is a monorepo (pnpm workspaces + Turborepo) that holds all three apps 
 | `apps/web` | Website: every app feature plus the admin and management tools. See [apps/web/README.md](apps/web/README.md). | Next.js 16, React, Tailwind 4 | 3001 |
 | `apps/mobile` | iOS / Android app. See [apps/mobile/README.md](apps/mobile/README.md). | Expo SDK 58, React Native, Expo Router | — |
 | `packages/shared` | Code used by all three apps: API reply types, input limits, YouTube / age / practice-hour helpers. | TypeScript | — |
-| `docs/` | [Phase D launch checklist](docs/phase-d-checklist.md): accounts and decisions needed before going live. | — | — |
+| `docs/` | [Project docs](docs/README.md): overview and users, architecture and flows, features and tester guide, Mac / Windows setup, Phase D checklist. | — | — |
 
 ## Architecture
 
